@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TEN.Api/TEN.Api.csproj" />
+  <Project Path="TEN.Application/TEN.Application.csproj" />
+  <Project Path="TEN.Domain/TEN.Domain.csproj" />
+  <Project Path="TEN.Infrastructure/TEN.Infrastructure.csproj" />
+</Solution>
